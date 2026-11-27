@@ -1,10 +1,9 @@
-# Margin for Mac
+# Margin has moved
 
-Downloads for Margin, the meeting note taker that works on your Mac. This repository holds only the release files.
+Margin is open source now, and its releases live with its code:
+**[github.com/brandonzalcman/margin](https://github.com/brandonzalcman/margin)**.
 
-**[Download the latest Margin for Mac](https://github.com/brandonzalcman/margin-releases/releases/latest/download/Margin-mac-arm64.dmg)**
+**[Download the latest Margin for Mac](https://github.com/brandonzalcman/margin/releases/latest/download/Margin-mac-arm64.dmg)**
 
-For Macs with Apple silicon, macOS 14.4 or later. Each release is signed and notarized by Apple. Open the disk image
-and drag Margin to Applications.
-
-Margin is built on [Yogurt](https://github.com/FrigadeHQ/yogurt), open source under the MIT licence.
+This repository is archived. Its 1.0.0 release stays here so older links keep working; new releases are published
+only in the Margin repo.
